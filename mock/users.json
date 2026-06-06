@@ -1,0 +1,66 @@
+[
+  {
+    "id": "u1",
+    "name": "Tayyab Ali",
+    "email": "tayyab@demo.com",
+    "role": "admin",
+    "avatar": "",
+    "createdAt": "2024-01-10T08:00:00Z"
+  },
+  {
+    "id": "u2",
+    "name": "Muhammad Ali",
+    "email": "muhammad@demo.com",
+    "role": "manager",
+    "avatar": "",
+    "createdAt": "2024-02-15T09:00:00Z"
+  },
+  {
+    "id": "u3",
+    "name": "Abdul Rehman",
+    "email": "abdul@demo.com",
+    "role": "member",
+    "avatar": "",
+    "createdAt": "2024-03-01T10:00:00Z"
+  },
+  {
+    "id": "u4",
+    "name": "Hassan Khan",
+    "email": "hassan@demo.com",
+    "role": "member",
+    "avatar": "",
+    "createdAt": "2024-03-10T11:00:00Z"
+  },
+  {
+    "id": "u5",
+    "name": "Usman Tariq",
+    "email": "usman@demo.com",
+    "role": "manager",
+    "avatar": "",
+    "createdAt": "2024-04-05T12:00:00Z"
+  },
+  {
+    "id": "u6",
+    "name": "Ayesha Noor",
+    "email": "ayesha@demo.com",
+    "role": "member",
+    "avatar": "",
+    "createdAt": "2024-04-20T13:00:00Z"
+  },
+  {
+    "id": "u7",
+    "name": "Fatima Zahra",
+    "email": "fatima@demo.com",
+    "role": "member",
+    "avatar": "",
+    "createdAt": "2024-05-01T14:00:00Z"
+  },
+  {
+    "id": "u8",
+    "name": "Maryam Ahmed",
+    "email": "maryam@demo.com",
+    "role": "member",
+    "avatar": "",
+    "createdAt": "2024-05-15T15:00:00Z"
+  }
+]
